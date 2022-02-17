@@ -7,11 +7,11 @@ This script will load all AudioClips and SoundCues (a custom class for playing m
 3. Put all of your AudioClips, SoundCues, and AudioMixers in the Resources folder. (Create the Resources folder if you don't already have it. The sub-folder structure doesn't matter to this script.)
 4. From anywhere in your game's code where you want to play a sound, use either of these 3 public methods:
 
-`AudioManager.Instance.[PlaySound()](https://github.com/BlackOpsBen/AudioManager/wiki/AudioManager.Instance.PlaySound())`
+`AudioManager.Instance.PlaySound()`
 
-`AudioManager.Instance.[PlaySoundLoop()](https://github.com/BlackOpsBen/AudioManager/wiki/AudioManager.Instance.PlaySoundLoop())`
+`AudioManager.Instance.PlaySoundLoop()`
 
-`AudioManager.Instance.[PlayDialog()](https://github.com/BlackOpsBen/AudioManager/wiki/AudioManager.Instance.PlayDialog())`
+`AudioManager.Instance.PlayDialog()`
 
 ## Public Methods
 * [PlaySound](https://github.com/BlackOpsBen/AudioManager/wiki/AudioManager.Instance.PlaySound())
