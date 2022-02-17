@@ -5,15 +5,18 @@ This script will load all AudioClips and SoundCues (a custom class for playing m
 1. Create an empty GameObject in your scene.
 2. Attach the "AudioManager" script to the GameObject.
 3. Put all of your AudioClips, SoundCues, and AudioMixers in the Resources folder. (Create the Resources folder if you don't already have it. The sub-folder structure doesn't matter to this script.)
-4. From anywhere in your game's code where you want to play a sound, use either of these two public methods:
+4. From anywhere in your game's code where you want to play a sound, use either of these 3 public methods:
 
-`AudioManager.Instance.PlaySound()`
+`AudioManager.Instance.[PlaySound()](https://github.com/BlackOpsBen/AudioManager/wiki/AudioManager.Instance.PlaySound())`
 
-`AudioManager.Instance.PlayDialog()`
+`AudioManager.Instance.[PlaySoundLoop()](https://github.com/BlackOpsBen/AudioManager/wiki/AudioManager.Instance.PlaySoundLoop())`
+
+`AudioManager.Instance.[PlayDialog()](https://github.com/BlackOpsBen/AudioManager/wiki/AudioManager.Instance.PlayDialog())`
 
 ## Public Methods
-* PlaySound
-* PlayDialog
+* [PlaySound](https://github.com/BlackOpsBen/AudioManager/wiki/AudioManager.Instance.PlaySound())
+* [PlaySoundLoop](https://github.com/BlackOpsBen/AudioManager/wiki/AudioManager.Instance.PlaySoundLoop())
+* [PlayDialog](https://github.com/BlackOpsBen/AudioManager/wiki/AudioManager.Instance.PlayDialog())
 
 ## Interrupt Modes
 There are 4 const ints in the AudioManager for use as "INTERRUPT_MODE" when using the PlayDialog() method. These determine whether characters will be allowed to speak and whether they will cut off any existing dialog.
